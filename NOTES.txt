@@ -1,0 +1,16 @@
+Do scatter plots with whiskers to display data 
+Bar plots take up too much space
+Take baseline of settings to ensure get rid of underlying errors
+Characterize my input Oscilloscope and Function Generator 
+Channel 3 in the Oscope was being very water 
+Take more trials to create statistics for design (multiple trials create confidence and repeatability)
+Get baseline of from function generator to Oscope 
+Fourier transform of residuals 
+Start Designing PCB and maybe 3d printing chassis to get input 
+Cooling system in order to turn this into a PCB
+Heatsinks and Fans
+We may need to increase the petri dish will change the behavior of the change 
+3.5 mm to 100 mm petri dish diameters?
+
+
+Media used in our device testing: DMEM + 10% fbs
