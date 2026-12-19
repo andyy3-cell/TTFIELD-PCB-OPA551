@@ -1,0 +1,3787 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "214a0d51-03c0-4662-85ce-d59194782e7d")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Amplifier_Operational:OPA551P"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 5.08 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "OPA551P"
+				(at 5.08 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+				(at 5.08 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+				(at 31.75 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "single opamp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "DIP*W7.62mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "OPA551P_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 2.54 270)
+					(length 3.81)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 -2.54 90)
+					(length 3.81)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -7.62 90)
+					(length 5.08)
+					(name "Flag"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_US"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.016 -0.254 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor, US symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_US_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_US_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 34.29 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e5d0fb5-c406-43a4-b549-0e7c2df4c987")
+	)
+	(junction
+		(at 74.93 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31dfdf4a-b67a-4404-b2bf-ffba17c520aa")
+	)
+	(junction
+		(at 175.26 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36e198d4-4d75-4079-abe0-2a651561a9cb")
+	)
+	(junction
+		(at 102.87 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40f29b0b-447a-4f1a-8507-725e515c33d8")
+	)
+	(junction
+		(at 46.99 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c70be9f-4dae-4a96-81a5-53b8fc2cc545")
+	)
+	(junction
+		(at 134.62 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4dd0e318-1dad-450f-9516-9dcff37604c5")
+	)
+	(junction
+		(at 134.62 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "674d75cc-7011-4044-9da1-29d077432d55")
+	)
+	(junction
+		(at 48.26 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69cd1ca5-37f9-4e98-949f-d988b9f95ef2")
+	)
+	(junction
+		(at 175.26 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bb94eb8-3902-4ac5-8307-ef1c1fd3238e")
+	)
+	(junction
+		(at 182.88 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81ffbd84-a88d-44e2-af5d-83be22d6066e")
+	)
+	(junction
+		(at 134.62 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acd27c60-71cd-400a-8c2d-da56d5197f24")
+	)
+	(junction
+		(at 74.93 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af8a0967-6509-4ee0-adf8-c8f539c24832")
+	)
+	(junction
+		(at 102.87 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6e26d38-3c2f-426b-8fb6-89f2e863fd67")
+	)
+	(junction
+		(at 182.88 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb70381d-9d25-4122-9bee-2747be0823de")
+	)
+	(junction
+		(at 223.52 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8c62dce-a9e8-423d-b107-f908eebc7555")
+	)
+	(junction
+		(at 223.52 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f76ae8f7-c675-4507-bdd2-fb5122113e82")
+	)
+	(junction
+		(at 182.88 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb88b017-a305-40e1-8f00-9c3bdc49f5b9")
+	)
+	(junction
+		(at 224.79 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff75a621-8507-4aff-aa47-39ec0d884b87")
+	)
+	(no_connect
+		(at 127 96.52)
+		(uuid "5033eed9-444d-47bc-b7e4-f79f6c1e10e5")
+	)
+	(no_connect
+		(at 215.9 72.39)
+		(uuid "665aa422-b6a7-4482-bfd4-dc13692d7ee1")
+	)
+	(no_connect
+		(at 217.17 48.26)
+		(uuid "962a8e82-7ec5-4f01-9250-8faff86fe903")
+	)
+	(no_connect
+		(at 127 71.12)
+		(uuid "a8365c4f-152e-4e43-bd09-81dc99345541")
+	)
+	(no_connect
+		(at 60.96 41.91)
+		(uuid "c9c4ce2e-9f35-4a36-ad56-027d66ecdb77")
+	)
+	(no_connect
+		(at 215.9 97.79)
+		(uuid "db87b982-7ebe-43f1-a866-2faa7d2330bf")
+	)
+	(no_connect
+		(at 60.96 74.93)
+		(uuid "ea0ca14e-254a-4d9b-ae2d-df915fb3d304")
+	)
+	(no_connect
+		(at 127 45.72)
+		(uuid "eaa49490-2d4a-468c-b14c-08575e0e91d2")
+	)
+	(wire
+		(pts
+			(xy 124.46 96.52) (xy 124.46 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07950b3c-25cc-4bd1-a0a0-5eb003a9fd68")
+	)
+	(wire
+		(pts
+			(xy 111.76 76.2) (xy 111.76 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c753649-d90d-4592-ba70-c6d47bd13f3d")
+	)
+	(wire
+		(pts
+			(xy 134.62 38.1) (xy 134.62 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c928695-e43d-4147-b2dd-d86f7b350536")
+	)
+	(wire
+		(pts
+			(xy 175.26 38.1) (xy 175.26 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1131fd2a-3425-4eef-9042-db299e36cae7")
+	)
+	(wire
+		(pts
+			(xy 214.63 48.26) (xy 214.63 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d823bc8-4ae7-42f6-8cee-6f65aef8a12f")
+	)
+	(wire
+		(pts
+			(xy 48.26 53.34) (xy 55.88 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "211374fa-c206-4f81-bd31-797bd424f94d")
+	)
+	(wire
+		(pts
+			(xy 95.25 35.56) (xy 102.87 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220841aa-286d-4feb-bed0-0cc1874a4b0a")
+	)
+	(wire
+		(pts
+			(xy 102.87 35.56) (xy 102.87 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2454df9e-7876-4a96-aae3-894ed5da3c97")
+	)
+	(wire
+		(pts
+			(xy 124.46 80.01) (xy 124.46 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a6a43ff-641f-46a1-bec0-bdbf98b7545d")
+	)
+	(wire
+		(pts
+			(xy 34.29 69.85) (xy 39.37 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b3ed875-a28c-4b2a-989e-b25e46f59ae4")
+	)
+	(wire
+		(pts
+			(xy 26.67 31.75) (xy 34.29 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca65eb2-9004-4b89-9e5a-db663eba97cf")
+	)
+	(wire
+		(pts
+			(xy 102.87 60.96) (xy 119.38 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cf34d6a-8b65-498d-b989-8e8c3a093925")
+	)
+	(wire
+		(pts
+			(xy 102.87 86.36) (xy 119.38 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e5a4093-9fe8-420d-a0e0-7355722d90bb")
+	)
+	(wire
+		(pts
+			(xy 102.87 60.96) (xy 102.87 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33947ff6-1647-4549-aed8-0479a8a2ac9b")
+	)
+	(wire
+		(pts
+			(xy 213.36 55.88) (xy 213.36 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "360ca69c-1d93-4e5e-b681-f970bc337f15")
+	)
+	(wire
+		(pts
+			(xy 74.93 64.77) (xy 74.93 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3675313a-149f-4b1f-9d53-0176b7d61eae")
+	)
+	(wire
+		(pts
+			(xy 111.76 40.64) (xy 119.38 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a4babf-226f-4b16-bca4-2274eccf737f")
+	)
+	(wire
+		(pts
+			(xy 134.62 76.2) (xy 111.76 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40534f91-fc4e-4d44-8b2d-98ad7d7a66af")
+	)
+	(wire
+		(pts
+			(xy 201.93 43.18) (xy 209.55 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43cb4deb-003c-4f85-8d30-f11a8f0ef694")
+	)
+	(wire
+		(pts
+			(xy 195.58 58.42) (xy 195.58 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45321231-a761-4207-bd93-7758c3f574f6")
+	)
+	(wire
+		(pts
+			(xy 64.77 86.36) (xy 74.93 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a120138-5aec-4322-ac89-3837885158fc")
+	)
+	(wire
+		(pts
+			(xy 74.93 34.29) (xy 68.58 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae1d40a-7db2-40e6-9382-286eb3ea3608")
+	)
+	(wire
+		(pts
+			(xy 182.88 38.1) (xy 209.55 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "572bcdc2-a4d9-4a4a-81de-65cd49f9339e")
+	)
+	(wire
+		(pts
+			(xy 194.31 87.63) (xy 208.28 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574533f7-040f-4ea3-99e8-78d228dc9926")
+	)
+	(wire
+		(pts
+			(xy 63.5 53.34) (xy 74.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58e066d5-d369-4e39-9994-749a6ddb91c6")
+	)
+	(wire
+		(pts
+			(xy 34.29 31.75) (xy 53.34 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d00e41-3a34-4add-acb9-dd7ffa6ff8af")
+	)
+	(wire
+		(pts
+			(xy 48.26 36.83) (xy 53.34 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bfea6f5-1b5b-47b8-945b-cdbdf62a4d08")
+	)
+	(wire
+		(pts
+			(xy 111.76 91.44) (xy 119.38 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6baa5e-e12a-4057-a5f7-6a15ec7cb7e9")
+	)
+	(wire
+		(pts
+			(xy 213.36 72.39) (xy 213.36 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fb97ee9-45d0-4e16-beef-da5e7165a13e")
+	)
+	(wire
+		(pts
+			(xy 200.66 92.71) (xy 208.28 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d10e91-2e51-4c84-aa0a-9b01ccd17b10")
+	)
+	(wire
+		(pts
+			(xy 58.42 57.15) (xy 58.42 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644398da-90c1-4f87-8726-8bdd8dd3ac38")
+	)
+	(wire
+		(pts
+			(xy 224.79 53.34) (xy 201.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64b8b389-9d65-46d8-bc64-c0d6207ad590")
+	)
+	(wire
+		(pts
+			(xy 194.31 78.74) (xy 194.31 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6db2d6e7-c3d6-45a6-aac3-c02d2294e9b1")
+	)
+	(wire
+		(pts
+			(xy 138.43 38.1) (xy 134.62 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75cd4dfa-0f5d-4dc5-890f-8827719d106d")
+	)
+	(wire
+		(pts
+			(xy 74.93 53.34) (xy 74.93 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c6167e-1c03-4b9d-82d2-720d6909c094")
+	)
+	(wire
+		(pts
+			(xy 58.42 25.4) (xy 58.42 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79983ff3-f810-4280-bd56-0155b51d63b0")
+	)
+	(wire
+		(pts
+			(xy 34.29 69.85) (xy 34.29 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cfe4c78-5ce3-4648-be0e-9cef38ee2276")
+	)
+	(wire
+		(pts
+			(xy 111.76 101.6) (xy 111.76 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f884726-f6e5-4b3e-ad2f-22406027ede1")
+	)
+	(wire
+		(pts
+			(xy 46.99 69.85) (xy 53.34 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8019b1b9-cdd2-4f1e-9200-ffca10b17cfe")
+	)
+	(wire
+		(pts
+			(xy 227.33 64.77) (xy 223.52 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c5446b3-82ce-4284-9b56-cdd3c6c7b749")
+	)
+	(wire
+		(pts
+			(xy 74.93 67.31) (xy 74.93 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d82bed8-77cb-4bb6-8d85-142d5e9da765")
+	)
+	(wire
+		(pts
+			(xy 48.26 36.83) (xy 48.26 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e573948-12a5-4706-86bd-df041a5af506")
+	)
+	(wire
+		(pts
+			(xy 124.46 71.12) (xy 124.46 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f0e6bd9-73bf-4416-affb-18e0a79b2c51")
+	)
+	(wire
+		(pts
+			(xy 182.88 58.42) (xy 182.88 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "914b9dca-7681-4897-8ff9-4ec037d50d2c")
+	)
+	(wire
+		(pts
+			(xy 58.42 44.45) (xy 58.42 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9382ec92-52cf-4cff-a3bc-5fc14e7dde95")
+	)
+	(wire
+		(pts
+			(xy 134.62 50.8) (xy 111.76 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a70b789-6d7b-4707-98e3-14592d6b1755")
+	)
+	(wire
+		(pts
+			(xy 134.62 101.6) (xy 111.76 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ba9413b-d873-44ad-a7d4-6481d6efcd84")
+	)
+	(wire
+		(pts
+			(xy 223.52 90.17) (xy 223.52 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3ae9307-9fcc-437b-82e4-99de6d8e4319")
+	)
+	(wire
+		(pts
+			(xy 134.62 63.5) (xy 137.16 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa728ce5-7db7-4907-a6d6-348455b1f825")
+	)
+	(wire
+		(pts
+			(xy 200.66 102.87) (xy 200.66 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abdab7fc-daba-48c4-9772-60f100f27539")
+	)
+	(wire
+		(pts
+			(xy 74.93 30.48) (xy 74.93 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae173543-8d06-424c-9bbc-0e3156b0bc47")
+	)
+	(wire
+		(pts
+			(xy 182.88 38.1) (xy 182.88 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af6f86fa-b4da-49d5-bee1-9f74a79a2cea")
+	)
+	(wire
+		(pts
+			(xy 182.88 78.74) (xy 194.31 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b26d4a99-2f44-4eb0-901d-344d036a9b7f")
+	)
+	(wire
+		(pts
+			(xy 46.99 69.85) (xy 46.99 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b29d45e3-4757-4dce-91f0-35bc7b54a625")
+	)
+	(wire
+		(pts
+			(xy 228.6 40.64) (xy 224.79 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c008d552-d581-491e-8abf-cf0dac93690e")
+	)
+	(wire
+		(pts
+			(xy 170.18 38.1) (xy 175.26 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2177c1f-82cf-408c-938d-6f0f6a28f20e")
+	)
+	(wire
+		(pts
+			(xy 58.42 76.2) (xy 58.42 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c28891cc-315e-4a69-97cc-12ec9f21f82e")
+	)
+	(wire
+		(pts
+			(xy 182.88 58.42) (xy 195.58 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3641d08-6a96-44ae-b5e6-09fa62ddcb1b")
+	)
+	(wire
+		(pts
+			(xy 182.88 78.74) (xy 182.88 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5160c43-4b84-4982-a160-e45b778cb6d9")
+	)
+	(wire
+		(pts
+			(xy 223.52 102.87) (xy 200.66 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c84337d2-1584-4218-889a-558d99363da5")
+	)
+	(wire
+		(pts
+			(xy 224.79 40.64) (xy 224.79 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caed410b-2ce5-4e23-b68f-6fc4afb06eeb")
+	)
+	(wire
+		(pts
+			(xy 102.87 35.56) (xy 119.38 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc97aae8-1ab3-4023-88a6-ffd0746b3aca")
+	)
+	(wire
+		(pts
+			(xy 111.76 66.04) (xy 119.38 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfde3a43-875d-43bd-89f8-648e2d6c48eb")
+	)
+	(wire
+		(pts
+			(xy 134.62 88.9) (xy 134.62 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0e0de19-9f87-45cb-bf84-a7694c10beda")
+	)
+	(wire
+		(pts
+			(xy 40.64 36.83) (xy 38.1 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f0ba39-afb2-4172-be06-bf8646dbe14e")
+	)
+	(wire
+		(pts
+			(xy 213.36 81.28) (xy 213.36 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d44caa8a-cca5-445a-8dee-0b32b78cb129")
+	)
+	(wire
+		(pts
+			(xy 134.62 88.9) (xy 137.16 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d487243f-739e-4542-8b82-507267e181f2")
+	)
+	(wire
+		(pts
+			(xy 200.66 67.31) (xy 208.28 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4e33e42-c92f-4013-ae7e-02569c5d1dad")
+	)
+	(wire
+		(pts
+			(xy 46.99 86.36) (xy 57.15 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8582387-a942-4bf5-9ab1-b2b84802df9b")
+	)
+	(wire
+		(pts
+			(xy 124.46 54.61) (xy 124.46 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da75ed71-ca60-4ac7-8b94-79687eed0c9b")
+	)
+	(wire
+		(pts
+			(xy 175.26 58.42) (xy 175.26 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab7ad90-b6e6-4814-bae7-981ddffddd8e")
+	)
+	(wire
+		(pts
+			(xy 124.46 29.21) (xy 124.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dada32c8-aae5-4c70-b93b-8abf5c914b19")
+	)
+	(wire
+		(pts
+			(xy 201.93 53.34) (xy 201.93 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e346ca5b-b4d3-4cd4-8cf0-147fa03e1722")
+	)
+	(wire
+		(pts
+			(xy 195.58 62.23) (xy 208.28 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7bd5c86-09e5-48ec-ab33-7b13037870ec")
+	)
+	(wire
+		(pts
+			(xy 223.52 77.47) (xy 200.66 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecee1b04-9f09-4c2d-ac6f-5c949f46a15a")
+	)
+	(wire
+		(pts
+			(xy 124.46 45.72) (xy 124.46 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efccc19f-b534-4ea9-a0f3-4c1295869978")
+	)
+	(wire
+		(pts
+			(xy 223.52 64.77) (xy 223.52 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4150215-30c6-4e18-9ee3-afe5b2e040db")
+	)
+	(wire
+		(pts
+			(xy 200.66 77.47) (xy 200.66 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f624b111-304f-4cc6-9239-55c584d2e248")
+	)
+	(wire
+		(pts
+			(xy 213.36 97.79) (xy 213.36 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7bce57f-e71a-4f2e-b9e4-4b38460d997f")
+	)
+	(wire
+		(pts
+			(xy 214.63 31.75) (xy 214.63 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8585272-c3c5-4acd-adcf-5f1fa3843ad5")
+	)
+	(wire
+		(pts
+			(xy 134.62 63.5) (xy 134.62 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc82c5fc-ba56-4be4-84f8-217e18f257e3")
+	)
+	(wire
+		(pts
+			(xy 74.93 67.31) (xy 68.58 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdf2a2f7-4655-45a9-830a-29e152199bc8")
+	)
+	(wire
+		(pts
+			(xy 227.33 90.17) (xy 223.52 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe0aae53-e30c-4cbe-a519-45d4ada04a48")
+	)
+	(wire
+		(pts
+			(xy 111.76 50.8) (xy 111.76 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff64e296-1e93-49f5-b75d-589581de9e03")
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 124.46 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0860f604-3712-4a92-91e1-af882c8a3e18")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.4885 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DEVICE 1X+"
+		(shape output)
+		(at 138.43 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ea4937d-b111-42a3-bb36-37a6cf08fce2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.9056 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-NODE1X"
+		(shape input)
+		(at 170.18 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "11cf44e8-5912-4605-b58e-bf328f430826")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.1234 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 214.63 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "166dbcc5-00b1-4fe4-9923-b59cc21d9c29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.6585 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+NODE1X"
+		(shape output)
+		(at 74.93 30.48 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "192f64c3-15db-4b68-93d9-bd5a8f55fb9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 18.4234 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 58.42 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2113813a-886b-4243-9ba8-7622fd229688")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3915 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DEVICE 1X-"
+		(shape output)
+		(at 228.6 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2692074e-099d-4217-9656-cfa674289600")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 243.0756 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 213.36 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28940e4e-e66f-4e03-9800-00a66c214376")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 224.3885 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 124.46 97.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a306c8d-9cf7-4958-bc76-b64c59750282")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.4315 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 213.36 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b0451f6-bfc5-4b91-a916-989c5d16e59b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.3315 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 58.42 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c920fd2-fd98-41cd-bdd3-0b26ef959593")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.4485 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 213.36 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e9370ff-1e42-4bbf-b5b1-c9ffc9a9c701")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 224.3885 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DEVICE 3X-"
+		(shape output)
+		(at 227.33 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "621e136c-7d33-431e-aff9-d170ae1b9014")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.8056 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 58.42 57.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6fc7bb76-ed19-4851-aaf8-a9acc9d3bf40")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.4485 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 214.63 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75e1aead-efbc-4dd6-9e1d-b7a6a18808c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.6015 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 124.46 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c3ef4d3-599d-402f-bd39-1c0c308ddc3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.4885 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DEVICE 2X-"
+		(shape output)
+		(at 227.33 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5179927-9e26-462d-b4da-03d2b3b24dcc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.8056 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+POWER"
+		(shape input)
+		(at 124.46 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a7b81afa-073b-48cf-9567-3481565700eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.4885 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "FGX"
+		(shape input)
+		(at 26.67 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b2cc1d36-8d52-4f20-b039-dd08ab80774d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.1167 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+NODE1X"
+		(shape input)
+		(at 95.25 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc2122ff-5ed6-447e-96c5-3f09b9a3588a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.1934 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 124.46 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cbf43b99-620d-4859-8041-c03cbbdbbce6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.4315 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 58.42 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cbfc80e0-1b3f-4ab7-9f04-4c1c6b5cdc5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3915 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-NODE1X"
+		(shape output)
+		(at 74.93 64.77 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc7a416b-63dd-4d15-90dd-6c08bbb5654c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 52.7134 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 124.46 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5a3dcd2-ca05-4a86-b4fa-6d4a9d939e31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.4315 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DEVICE 2X+"
+		(shape output)
+		(at 137.16 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb0e1b08-d9b1-461f-ae59-91f437d282d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.6356 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "DEVICE 3X+"
+		(shape output)
+		(at 137.16 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f42ed1f3-b430-4d19-9912-6e3e0cc4892d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.6356 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "-POWER"
+		(shape input)
+		(at 213.36 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f872da8a-496b-4781-921e-3c0b8299c567")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.3315 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 182.88 83.82 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19c0b9a6-b300-47c6-83b8-fbfc27a83e02")
+		(property "Reference" "R10"
+			(at 185.42 82.5499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "20K"
+			(at 185.42 85.0899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.864 83.566 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 182.88 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 182.88 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b3c88dbb-62a5-49ec-8cba-f7216a4deefe")
+		)
+		(pin "2"
+			(uuid "90810dcd-d5e4-447f-abda-6dbc98ad5ede")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 127 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30e6c540-2090-4376-97a1-95f7d23b71f9")
+		(property "Reference" "U3"
+			(at 131.826 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 131.826 34.036 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 132.08 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 158.75 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 127 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a85270dc-72bb-471a-9aec-07a77b7bd99f")
+		)
+		(pin "3"
+			(uuid "cc1f6bbe-87b4-46c1-8e1e-884e8d22bfb2")
+		)
+		(pin "5"
+			(uuid "4c12d858-a0cb-4f31-9a71-613ae2a82038")
+		)
+		(pin "6"
+			(uuid "f33a4f32-51c5-48b9-bd74-b1a79753abd1")
+		)
+		(pin "4"
+			(uuid "efc8f53a-4458-4abb-8609-5e77e1ec6131")
+		)
+		(pin "8"
+			(uuid "e3e551d6-1b3e-4b16-889e-273253c9ecf5")
+		)
+		(pin "1"
+			(uuid "dd8b09cc-d10c-4c78-b6aa-dca1287d71e7")
+		)
+		(pin "7"
+			(uuid "0f519e34-2aec-474b-966c-18d698a39e4a")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 44.45 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "35330e1d-f414-40a3-8ff0-932d6f9d9287")
+		(property "Reference" "R1"
+			(at 44.45 30.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 44.45 33.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.704 35.814 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 44.45 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7b241f66-3769-4829-80f4-053e47bada98")
+		)
+		(pin "2"
+			(uuid "6ab6c5fe-d03f-4110-ba96-a793c753078d")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 179.07 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46910428-ec7b-4854-bf9f-11302c7aad59")
+		(property "Reference" "R9"
+			(at 179.07 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 179.07 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.324 77.724 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 179.07 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 179.07 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2780155f-c093-4c1c-ac64-871e4202ccc8")
+		)
+		(pin "2"
+			(uuid "220be84a-c786-429a-98ae-718e491b95a2")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 64.77 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "536a8146-f77d-410c-9b52-9a4532d9c733")
+		(property "Reference" "#PWR02"
+			(at 46.99 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 64.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "260c2987-246d-4609-9bba-1e28271b6841")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 43.18 69.85 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ddd67fa-bf8e-487f-b31a-6e86f5d01404")
+		(property "Reference" "R3"
+			(at 43.18 63.5 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 43.18 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 42.926 70.866 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 43.18 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1729d5b-335e-47f1-ba72-79bfc46bc3fc")
+		)
+		(pin "2"
+			(uuid "90133284-d0b1-4d8b-b8df-6b41804e0c2f")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 182.88 43.18 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7867dc55-f5ed-4cb2-8d1b-e16437811ad5")
+		(property "Reference" "R6"
+			(at 185.42 41.9099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "20K"
+			(at 185.42 44.4499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.864 42.926 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 182.88 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 182.88 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3ba11713-899b-42ea-8ed5-2b95227a2ec3")
+		)
+		(pin "2"
+			(uuid "3fee5643-c848-44ff-8de4-57141b8609d8")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 60.96 86.36 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c4bb48d-27d0-4ba8-8f76-2e85e91ce2ce")
+		(property "Reference" "R4"
+			(at 60.96 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 60.96 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 61.214 85.344 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 60.96 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fe074866-3a4b-46ba-9c42-0916d83a2031")
+		)
+		(pin "1"
+			(uuid "ef989305-bb3d-4531-b76c-7eb193598939")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e80054e-de24-4d3a-a22d-50c1aabf4143")
+		(property "Reference" "#PWR010"
+			(at 182.88 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3d3e71e5-0f0f-4e11-91b0-4987c7b6f46b")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 127 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "98afecde-f6eb-4f86-b49c-8c1dd413413c")
+		(property "Reference" "U5"
+			(at 131.826 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 131.826 84.836 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 132.08 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 158.75 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 127 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "edc2d0f1-d16e-4d40-8d74-77298a10407f")
+		)
+		(pin "3"
+			(uuid "b09cd594-9dda-49a3-ab18-b0658e26fb4e")
+		)
+		(pin "5"
+			(uuid "530ea481-1411-415c-9623-3a5ee5f87aea")
+		)
+		(pin "6"
+			(uuid "7645a991-b0bb-4a8f-9de2-2d4e6b80c4d5")
+		)
+		(pin "4"
+			(uuid "be6aa3b5-e6e9-4eb8-a495-1a130af8b88d")
+		)
+		(pin "8"
+			(uuid "0f708e3f-087c-4769-86ed-b7b79239d9e9")
+		)
+		(pin "1"
+			(uuid "978a7925-332a-4461-8a11-da451c009af7")
+		)
+		(pin "7"
+			(uuid "c606baaa-8082-473c-90cd-c13ddfe586c7")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98fe8415-44f8-46a3-ba9f-b0140467522d")
+		(property "Reference" "#PWR01"
+			(at 38.1 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0586c7df-71d2-4e0c-aab9-912356968d8e")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 60.96 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9c48d137-0d21-49ca-8777-ea0159c51358")
+		(property "Reference" "U1"
+			(at 65.786 27.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 65.786 30.226 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 66.04 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 92.71 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 60.96 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1e1de9db-afeb-4895-a1a4-3a285afdfacc")
+		)
+		(pin "3"
+			(uuid "33ad63f4-4fdf-4127-ac18-b99434305eba")
+		)
+		(pin "5"
+			(uuid "ca5f4f53-ba80-404a-b66c-aeada4a4d1f5")
+		)
+		(pin "6"
+			(uuid "8afa053c-7bd6-47c8-8ba4-af44b46b3ac3")
+		)
+		(pin "4"
+			(uuid "326c5dd0-2f5c-4bf3-af4f-d4f14f08fa8e")
+		)
+		(pin "8"
+			(uuid "ec9464e6-5ecf-4619-936e-24bc59ccdb6a")
+		)
+		(pin "1"
+			(uuid "5889de57-7fa4-4272-81bd-e4a42f580c32")
+		)
+		(pin "7"
+			(uuid "7b84896d-25da-46c4-97fb-3ccb2a622126")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 59.69 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e783ceb-6957-494d-804e-655406846e55")
+		(property "Reference" "R2"
+			(at 59.69 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 59.69 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.944 52.324 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 59.69 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 59.69 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2019aba0-ce4a-4ea1-8c0e-6b2298d08b1c")
+		)
+		(pin "2"
+			(uuid "7146ab32-85f9-4bf3-87c1-0210baabf029")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 127 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "abeec122-550c-4fe4-8957-aa0572040984")
+		(property "Reference" "U4"
+			(at 131.826 56.896 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 131.826 59.436 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 132.08 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 158.75 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 127 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e708b2b0-b1bf-427c-a72b-8ef7818a41b7")
+		)
+		(pin "3"
+			(uuid "3c938526-8e0b-4479-b7ee-d583c39c40a8")
+		)
+		(pin "5"
+			(uuid "5278b956-51ec-4981-9bfc-6e507d8cc1ce")
+		)
+		(pin "6"
+			(uuid "77b13eee-6476-4deb-8d84-b6683e8ad3f3")
+		)
+		(pin "4"
+			(uuid "a9d764b1-0d91-40ea-8882-ac68a24ad9af")
+		)
+		(pin "8"
+			(uuid "5e816ce4-a1f6-495a-bacd-00d926df6817")
+		)
+		(pin "1"
+			(uuid "7b0b0c33-7454-46c1-bcc6-c716f8bd0bea")
+		)
+		(pin "7"
+			(uuid "5a3950fe-3b32-4966-a762-435ef0f9e376")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 179.07 58.42 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c422ada8-8649-48f6-856b-3cbd3c6b4fa7")
+		(property "Reference" "R7"
+			(at 179.07 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 179.07 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.324 57.404 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 179.07 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 179.07 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30702f15-34f5-42bc-b4c5-dc4df70cc515")
+		)
+		(pin "2"
+			(uuid "92ab8a31-75d8-4c19-90c0-8176a783a922")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cca6cc39-ab69-4e30-904d-e55ad19cb5b5")
+		(property "Reference" "#PWR014"
+			(at 182.88 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0deebd59-e991-4d5c-a33d-721d585553bb")
+		)
+		(instances
+			(project ""
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 179.07 38.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d42485a2-8389-4640-8b96-fcc5b9f71836")
+		(property "Reference" "R15"
+			(at 179.07 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 179.07 34.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.324 37.084 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 179.07 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 179.07 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cbf6b6d0-407a-42f2-af7d-d2922610aa8a")
+		)
+		(pin "2"
+			(uuid "80b258d7-164e-437f-83e5-e43c8b7970d6")
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 182.88 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d434500a-8f17-4b1f-8091-a08d8a33ab11")
+		(property "Reference" "#PWR011"
+			(at 182.88 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 182.88 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "72641b1b-735b-44a6-a680-5cb326f3c12c")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 60.96 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d6830070-2bc0-4b0f-ba29-120ba3290cfa")
+		(property "Reference" "U2"
+			(at 65.786 60.706 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 65.786 63.246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 66.04 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 92.71 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 60.96 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e8e1c2bb-8555-475f-96be-19db80b513ba")
+		)
+		(pin "3"
+			(uuid "3d450e5e-48d2-4255-bfb7-d9b7f4977811")
+		)
+		(pin "5"
+			(uuid "f38781c4-7287-4ddf-acf4-4c3c0fe86af1")
+		)
+		(pin "6"
+			(uuid "0d2072ba-9e3c-42be-a482-e77ca5ade4b1")
+		)
+		(pin "4"
+			(uuid "190cf042-0985-417c-b52a-bd22cf0f0325")
+		)
+		(pin "8"
+			(uuid "a4d6d407-9539-44ec-8e91-6c4e61fc6d78")
+		)
+		(pin "1"
+			(uuid "da08dea1-9adc-4846-9be3-24fe035c8d31")
+		)
+		(pin "7"
+			(uuid "10454aad-56a8-436a-9785-ecb8eed39169")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 182.88 63.5 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6cc1dce-1d22-4fe9-8932-f760eeeaf130")
+		(property "Reference" "R8"
+			(at 185.42 62.2299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "20K"
+			(at 185.42 64.7699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.864 63.246 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 182.88 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 182.88 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff02335e-0c09-4c94-b6e4-46db8f6c97c6")
+		)
+		(pin "2"
+			(uuid "62320531-2707-4a32-8cfd-a9bb0f25b411")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 217.17 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dcc44e3f-e048-457d-9998-17bb57b9abb6")
+		(property "Reference" "U6"
+			(at 221.996 34.036 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 221.996 36.576 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 222.25 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 248.92 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 217.17 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d1ad17c5-16c7-42c7-9413-d9a6772607ed")
+		)
+		(pin "3"
+			(uuid "c3aa223d-f84d-4980-82ea-09c9c0c8300d")
+		)
+		(pin "5"
+			(uuid "224c17eb-7795-4f08-bc4f-2e4bac00af2a")
+		)
+		(pin "6"
+			(uuid "fc279ae3-7ec5-4f42-88ad-46585b4a0290")
+		)
+		(pin "4"
+			(uuid "c0b87cbd-f049-4e55-8569-63f4401cee53")
+		)
+		(pin "8"
+			(uuid "cd700cd0-61e3-490c-b82f-f0eff8e9cf64")
+		)
+		(pin "1"
+			(uuid "9dc79cd9-1f34-4a8f-9b46-3f669a320a53")
+		)
+		(pin "7"
+			(uuid "73c68888-7bc3-4711-b8a9-b00c57d0795f")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 215.9 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e81fd976-754a-4633-bc7f-745c3ba5b22e")
+		(property "Reference" "U8"
+			(at 220.726 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 220.726 86.106 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 220.98 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 247.65 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 215.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f894827c-0a19-41cb-ad35-a2b8b40443a3")
+		)
+		(pin "3"
+			(uuid "f70f051c-81eb-4e17-a05e-b02a24b5d40e")
+		)
+		(pin "5"
+			(uuid "6efbab73-51f9-4127-a365-3ce600514fb8")
+		)
+		(pin "6"
+			(uuid "def3fd0b-ab5d-450c-808d-218b36d1fd8f")
+		)
+		(pin "4"
+			(uuid "80c6af8e-457f-438a-a0b1-0ec8d5a5a49e")
+		)
+		(pin "8"
+			(uuid "e837123b-6fa9-48ab-8f69-c4cec916fa14")
+		)
+		(pin "1"
+			(uuid "b68d7907-4c44-4982-9824-2bd22ab4fc17")
+		)
+		(pin "7"
+			(uuid "7e5cf756-f6ac-499e-9e7e-5828f64b6d0b")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA551P")
+		(at 215.9 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ed3c5eb4-d735-4042-80e5-609baffd8634")
+		(property "Reference" "U7"
+			(at 220.726 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA551P"
+			(at 220.726 60.706 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 220.98 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa551.pdf"
+			(at 247.65 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "High-Voltage High-Current Operational Amplifier, bandwidth 3MHz, slew-rate 15V/us, DIP-8"
+			(at 215.9 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6fa5b9d0-f2df-46cd-8d15-cc0a347c226f")
+		)
+		(pin "3"
+			(uuid "f4e4b270-01a9-4630-b470-dc774667229a")
+		)
+		(pin "5"
+			(uuid "975bcef6-5a6d-4a66-b939-a8a51175cd1c")
+		)
+		(pin "6"
+			(uuid "68201156-8f25-44f5-a91f-9fd8833f497f")
+		)
+		(pin "4"
+			(uuid "95094cf9-366a-4da6-9bb7-9f18bc7534d3")
+		)
+		(pin "8"
+			(uuid "3d8f4cfb-e47b-47c3-b8d1-00ab79663359")
+		)
+		(pin "1"
+			(uuid "8fcc68b7-5e9d-4f61-8c29-d58932deffbe")
+		)
+		(pin "7"
+			(uuid "72d2915e-00a5-48da-aed0-7a4fddbb2760")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
