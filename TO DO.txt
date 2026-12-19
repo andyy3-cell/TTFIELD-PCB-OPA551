@@ -1,0 +1,10 @@
+Research on DC fans to help cool down OPA551s 
+- Find a way to power Fans from Power supply (say come from +/- 12 Volt supply)
+- 5 V DC fan? 
+Start PCB design 
+- Through holes for mounting 
+- 2 Layer PCB
+- Make it compact so we can bulk order 
+Add status LEDs? 
+
+Poop
