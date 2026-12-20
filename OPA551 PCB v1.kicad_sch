@@ -1582,6 +1582,48 @@
 		)
 	)
 	(sheet
+		(at 166.37 95.25)
+		(size 48.26 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e96ed7b9-055e-419b-8a52-1672fed0d9fa")
+		(property "Sheetname" "Amplifiers to Output"
+			(at 166.37 94.5384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Amplifiers to Output .kicad_sch"
+			(at 166.37 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 86.36 83.82)
 		(size 58.42 22.86)
 		(exclude_from_sim no)

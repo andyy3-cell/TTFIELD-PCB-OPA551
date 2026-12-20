@@ -1045,7 +1045,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 64.77) (xy 223.52 64.77)
+			(xy 228.6 64.77) (xy 223.52 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1475,7 +1475,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 90.17) (xy 223.52 90.17)
+			(xy 228.6 90.17) (xy 223.52 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1759,7 +1759,7 @@
 	)
 	(global_label "DEVICE 3X-"
 		(shape output)
-		(at 227.33 90.17 0)
+		(at 228.6 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1769,7 +1769,7 @@
 		)
 		(uuid "621e136c-7d33-431e-aff9-d170ae1b9014")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.8056 90.17 0)
+			(at 243.0756 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1847,7 +1847,7 @@
 	)
 	(global_label "DEVICE 2X-"
 		(shape output)
-		(at 227.33 64.77 0)
+		(at 228.6 64.77 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1857,7 +1857,7 @@
 		)
 		(uuid "a5179927-9e26-462d-b4da-03d2b3b24dcc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.8056 64.77 0)
+			(at 243.0756 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3254,7 +3254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d42485a2-8389-4640-8b96-fcc5b9f71836")
-		(property "Reference" "R15"
+		(property "Reference" "R24"
 			(at 179.07 31.75 90)
 			(effects
 				(font
@@ -3302,6 +3302,14 @@
 		)
 		(pin "2"
 			(uuid "80b258d7-164e-437f-83e5-e43c8b7970d6")
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996/767bf70c-c3b6-4e4c-a01a-3b7e7c23f89b"
+					(reference "R24")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
