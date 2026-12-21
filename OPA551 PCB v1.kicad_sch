@@ -1125,7 +1125,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100 nF"
 			(at 43.18 39.3699 0)
 			(effects
 				(font
@@ -1134,7 +1134,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 38.4048 34.29 0)
 			(effects
 				(font
@@ -1335,7 +1335,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100 nF"
 			(at 43.18 64.7699 0)
 			(effects
 				(font
@@ -1344,7 +1344,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 38.4048 59.69 0)
 			(effects
 				(font
@@ -1523,6 +1523,47 @@
 		)
 	)
 	(sheet
+		(at 21.59 119.38)
+		(size 43.18 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "220eb8e5-a7a3-5793-a6df-83994a44ea4c")
+		(property "Sheetname" "Coupling Capacitors"
+			(at 21.59 118.6684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Supply bypass.kicad_sch"
+			(at 21.59 138.0746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OPA551 PCB v1"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 21.59 83.82)
 		(size 53.34 26.67)
 		(exclude_from_sim no)
@@ -1547,7 +1588,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "TESt.kicad_sch"
+		(property "Sheetfile" "X Axis Amplifiers.kicad_sch"
 			(at 21.59 111.0746 0)
 			(effects
 				(font
@@ -1565,7 +1606,7 @@
 		)
 	)
 	(sheet
-		(at 166.37 95.25)
+		(at 86.36 120.65)
 		(size 48.26 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1581,7 +1622,7 @@
 		)
 		(uuid "e96ed7b9-055e-419b-8a52-1672fed0d9fa")
 		(property "Sheetname" "Amplifiers to Output"
-			(at 166.37 94.5384 0)
+			(at 86.36 119.9384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1589,8 +1630,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Amplifiers to Output .kicad_sch"
-			(at 166.37 112.3446 0)
+		(property "Sheetfile" "Amplifiers to Output.kicad_sch"
+			(at 86.36 137.7446 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1631,7 +1672,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "Y Axis Amplifiers.kicad_sch"
 			(at 86.36 107.2646 0)
 			(effects
 				(font
