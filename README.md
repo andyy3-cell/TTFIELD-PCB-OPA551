@@ -1,13 +1,15 @@
 # OPA551 PCB v1
 
-Open `OPA551 PCB v1.kicad_pro` with KiCad 9.
+EVERYTHING HERE IS THROUGH KiCAD V9.0 IF YOU OPEN WITH V10 IT WILL NOT LOAD. 
+- You can try and download the folder and convert to the current version if you want, but changes/modifications to the pcb design schematic will be in V9.0
 
 The main schematic contains the X and Y amplifier sheets, the output connections, and the supply bypass capacitors.
 
 ## Folder contents
 
-- `OPA551 PCB v1.kicad_pcb` contains the board layout.
-- The `.kicad_sch` files contain the main schematic and its hierarchical sheets. Keep them alongside the project file.
-- `Project references` contains breadboard data, notes, and the task list.
-- `OPA551 PCB v1-backups` contains KiCad project backups.
-- `TTFIELD-PCB-OPA551` is a separate Git repository retained for reference.
+- Master File is the current version I am thinking on exporting for manufacturing
+- All other folders are just designs that I am thinking about 
+- Notes & To Do is there for my own shenanigans that I want to think about 
+
+
+Have Fun!
