@@ -11,5 +11,6 @@ The main schematic contains the X and Y amplifier sheets, the output connections
 - All other folders are just designs that I am thinking about 
 - Notes & To Do is there for my own shenanigans that I want to think about 
 
+If you are curious about the different layouts check out LAYOUT GUIDE for everything
 
 Have Fun!
