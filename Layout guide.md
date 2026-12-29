@@ -1,15 +1,11 @@
 # OPA551 project guide
 
-## Placement projects
+## Projects
 
-- [2-layer project](OPA551%202%20Layer%20Placement/OPA551%20PCB%20Design.kicad_pro) — top and bottom copper, with a bottom ground zone.
-- [4-layer project](OPA551%204%20Layer%20Placement/OPA551%20PCB%20Design.kicad_pro) — internal ground and split supply planes.
+- [Master project](MASTER%20FILE/OPA551%20PCB%20v1.kicad_pro)
+- [2-layer project](OPA551%202%20Layer%20Placement/OPA551%20PCB%20Design.kicad_pro)
+- [4-layer project](OPA551%204%20Layer%20Placement/OPA551%20PCB%20Design.kicad_pro)
 
-Both are unrouted placement copies. Open the project file inside the desired folder.
+Each project folder contains its own schematic-based BOM.csv. The 2-layer board has been routed. The 4-layer board is a placement copy ready for routing.
 
-## Other projects
-
-- [Earlier routed design](OPA551%20PCB%20Design/OPA551%20PCB%20Design.kicad_pro) remains in the root because Windows reported the folder was in use.
-- The root-level OPA551 PCB v1 project and its schematic sheets are the original project.
-- Layout archive contains the earlier placement copy and the 2-layer placement check report.
-- Project references and existing backups and repository folders are preserved.
+The original project files and backups are preserved. Project references are in the Project references folder.

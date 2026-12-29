@@ -5,6 +5,129 @@
 	(uuid "d15727b3-51e4-4ac1-b4fa-27a4bdbd1996")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Conn_01x01_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_Coaxial"
 			(pin_names
 				(offset 1.016)
@@ -516,131 +639,7 @@
 			)
 			(embedded_fonts no)
 		)
-	
-(symbol "Connector:Conn_01x01_Socket"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "J"
-			(at 0 2.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01_Socket"
-			(at 0 -2.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_locked" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "connector"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "Conn_01x01_Socket_1_1"
-			(polyline
-				(pts
-					(xy -1.27 0) (xy -0.508 0)
-				)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0 -0.508)
-				(mid -0.5058 0)
-				(end 0 0.508)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
 	)
-)
 	(junction
 		(at 39.37 67.31)
 		(diameter 0)
@@ -764,6 +763,26 @@
 		)
 	)
 	(global_label "GND"
+		(shape input)
+		(at 64.77 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "40ec2129-54f3-5d3c-a853-2c0485b542c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.77 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
 		(shape output)
 		(at 54.61 26.67 180)
 		(fields_autoplaced yes)
@@ -829,7 +848,6 @@
 			)
 		)
 	)
-	
 	(global_label "GND"
 		(shape input)
 		(at 105.41 46.99 270)
@@ -852,7 +870,6 @@
 			)
 		)
 	)
-	
 	(global_label "-POWER"
 		(shape input)
 		(at 33.02 67.31 180)
@@ -1107,7 +1124,6 @@
 				(hide yes)
 			)
 		)
-		
 		(pin "1"
 			(uuid "3b192ad3-9807-464f-b215-8ff3a3a20bce")
 		)
@@ -1468,6 +1484,68 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
+		(at 69.85 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8d04dae5-a3bc-5cff-9835-8e6dbdcd68f6")
+		(property "Reference" "J8"
+			(at 69.85 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector:Banana_Cliff_FCR7350G_S16N-PC_Horizontal"
+			(at 69.85 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e76621b-daf1-5f2c-b0c5-410057ae4f59")
+		)
+		(instances
+			(project "OPA551 PCB Design"
+				(path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
 		(at 48.26 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1521,7 +1599,6 @@
 				(hide yes)
 			)
 		)
-		
 		(pin "1"
 			(uuid "f828074a-5501-4500-a89d-d1a6a345bbcd")
 		)
@@ -1773,15 +1850,4 @@
 		)
 	)
 	(embedded_fonts no)
-
-  (symbol (lib_id "Connector:Conn_01x01_Socket") (at 69.85 140.97 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-    (uuid "8d04dae5-a3bc-5cff-9835-8e6dbdcd68f6")
-    (property "Reference" "J8" (at 69.85 137.16 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "GND" (at 69.85 144.78 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Connector:Banana_Cliff_FCR7350G_S16N-PC_Horizontal" (at 69.85 140.97 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "6e76621b-daf1-5f2c-b0c5-410057ae4f59"))
-    (instances (project "OPA551 PCB Design" (path "/d15727b3-51e4-4ac1-b4fa-27a4bdbd1996" (reference "J8") (unit 1)))))
-  (global_label "GND" (shape input) (at 64.77 140.97 180)
-    (effects (font (size 1.27 1.27)) (justify right)) (uuid "40ec2129-54f3-5d3c-a853-2c0485b542c1"))
 )
