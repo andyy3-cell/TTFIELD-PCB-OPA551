@@ -7,4 +7,5 @@
 "J1","Conn_Coaxial","Connector:Banana_Cliff_FCR7350R_S16N-PC_Horizontal","1","","","","~"
 "J2","Conn_Coaxial","Connector:Banana_Cliff_FCR7350B_S16N-PC_Horizontal","1","","","","~"
 "J3,J4","Conn_Coaxial","Connector_Coaxial:BNC_TEConnectivity_1478035_Horizontal","2","","","","~"
+"J8","GND","Connector:Banana_Cliff_FCR7350G_S16N-PC_Horizontal","1","","","",""
 "U1-U16","OPA551P","Package_DIP:DIP-8_W7.62mm","16","","","","http://www.ti.com/lit/ds/symlink/opa551.pdf"
