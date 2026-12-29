@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.0*%
+%TF.CreationDate,2026-12-28T19:06:48-08:00*%
+%TF.ProjectId,OPA551 PCB v1,4f504135-3531-4205-9043-422076312e6b,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.0) date 2026-12-28 19:06:48*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X100000000Y-70000000D02*
+X180000000Y-70000000D01*
+X180000000Y-146000000D01*
+X100000000Y-146000000D01*
+X100000000Y-70000000D01*
+M02*
